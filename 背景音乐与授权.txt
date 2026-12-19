@@ -1,0 +1,79 @@
+﻿Kingdom Card tv1.74 background music
+The original six scene recordings in the first section are CC0 1.0 Universal:
+https://creativecommons.org/publicdomain/zero/1.0/
+
+MENU / Subspace, by Vitalezzz
+https://opengameart.org/content/subspace
+Source: https://opengameart.org/sites/default/files/subspace_loop.mp3
+SELECT / The Rift, by Vitalezzz
+https://opengameart.org/content/the-rift
+Source: https://opengameart.org/sites/default/files/the_rift_loop_0.mp3
+BATTLE / Unchained Destiny, by nene
+https://opengameart.org/content/unchained-destiny-rock
+Source: https://opengameart.org/sites/default/files/unchained_destiny_loop.wav
+BOSS / Artificial Devil, by Ragnar Random
+REWARD / Rock City Ransom, by Ragnar Random
+EXPLORE / In the Land of Morose Where the Ladies Smoke Cloves, by Ragnar Random
+https://opengameart.org/content/rock-music-pack
+Sources:
+https://opengameart.org/sites/default/files/04_-_artificial_devil.ogg
+https://opengameart.org/sites/default/files/01_-_rock_city_ransom.ogg
+https://opengameart.org/sites/default/files/25_-_in_the_land_of_morose_where_the_ladies_smoke_cloves.ogg
+
+Adaptations: decoded to stereo signed 16-bit 44.1kHz PCM WAV, DC removed,
+level/headroom adjusted and a 120ms circular overlap added at the loop junction.
+The original six scene compositions are retained at full length, about42 seconds to3 minutes each.
+Original downloads, editing tool and exact processing manifest are retained in development materials.
+Music streams locally and requires no network, account, codec plugin or Python at runtime.
+
+ELECTRONIC ROCK BATTLE REPLACEMENTS (2026-10-23):
+Music by Punch Deck:
+RISE / Rise
+https://punchdeck.bandcamp.com/track/rise
+COALESCENCE / Coalescence
+https://punchdeck.bandcamp.com/track/coalescence
+REMNANT_STAR / Remnant of a Star
+https://punchdeck.bandcamp.com/track/remnant-of-a-star
+The three Punch Deck recordings above are licensed under CC BY 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+Source: artist-published, publicly available Bandcamp MP3 streams on those pages.
+Changes: combat excerpts (Rise starts 48.917s, about97.834s; Coalescence starts43.146s,
+about86.292s; Remnant of a Star starts32s, 96s); PCM conversion, DC removal,
+level/headroom matching and120ms circular overlap. No tempo or pitch changes.
+
+DIGITAL_ROCK / Intense Digital Rock Theme
+SOUND AIRYLUVS by ISAo https://airyluvs.com/
+https://opengameart.org/content/intense-digital-rock-theme
+Source: https://opengameart.org/sites/default/files/dova_b8d_toys_master.mp3
+License: OGA-BY 3.0 https://static.opengameart.org/OGA-BY-3.0.txt
+License text included as LICENSE-OGA-BY-3.0.txt next to this file.
+Changes: PCM conversion, DC removal, level/headroom matching and120ms circular overlap.
+
+These recordings are used as credited adaptations; original composers retain attribution.
+Runtime: stereo44.1kHz /16-bit PCM, locally streamed, no network needed.
+Normal battles: five songs; bosses: four songs. One draw per encounter, no adjacent repeats.
+No DnB recordings are selected. The previous Virtual Rush, Energetic Electro Tune,
+JRPG Epic Rock Battle Theme #1 and OverDrive Final are removed from runtime music.
+
+SCENE MUSIC REPLACEMENTS (2026-11-05)
+SHOP_FURNITURE: Furniture Shop — SkyleTheFrench
+https://opengameart.org/content/furniture-shop
+Source: https://opengameart.org/sites/default/files/furniture_shop_loop.ogg
+License: CC0 1.0 Universal
+
+SHOP_ITEM: Welcome to the Item Shop — congusbongus
+https://opengameart.org/content/welcome-to-the-item-shop
+Source: https://opengameart.org/sites/default/files/welcome_to_the_item_shop_1.ogg
+License: CC0 1.0 Universal
+
+EXPLORE: Through The Universe — Vitalezzz
+https://opengameart.org/content/through-the-universe
+Source: https://opengameart.org/sites/default/files/throughtheuniverse_3.mp3
+License: CC0 1.0 Universal
+
+EXPLORE_MOMENT: Stop For A Moment — Vitalezzz
+https://opengameart.org/content/stop-for-a-moment
+Source: https://opengameart.org/sites/default/files/stop_for_a_moment_0.mp3
+License: CC0 1.0 Universal
+
+Changes: 44.1 kHz stereo signed 16-bit PCM; -18 LUFS target, -2 dBTP ceiling; 80 ms edge fades. Full tracks retained. Shop and map each alternate between two tracks; manual selections override scene switching.

@@ -1,0 +1,44 @@
+Recorded sound effects · updated 2026-10-22
+
+1. StarNinjas — 20 Sword Sound Effects (Attacks and Clashes)
+https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Creator profile: https://opengameart.org/users/starninjas
+Used: recorded sword attacks and clashes (original OGGs retained in developer assets).
+
+2. Vehicle / Jan Schupke — Fantasy Sound Effects (Tinysized SFX)
+https://opengameart.org/content/fantasy-sound-effects-tinysized-sfx
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Original readme and recordings retained in developer assets.
+Used: paper/pages, leather, coins, metal, wood, glass, water and whoosh recordings.
+
+Modifications: mono downmix, 44.1kHz resampling, leading-silence removal,
+short fades, level normalization, selected speed changes and layered recordings.
+All runtime files are PCM signed 16-bit WAV. No recording is required at runtime.
+Per-cue original file names and processing recipes: developer assets/realistic-sfx/asset-manifest.json.
+The original base pack provided 21 cues from these collections; ui-tap is now replaced as credited below.
+Selection stage audio (added 2026-10-23)
+- Glass Burst / sound 0148, Joseph SARDIN / BigSoundBank.
+  https://bigsoundbank.com/glass-burst-s0148.html
+  Recording: https://bigsoundbank.com/UPLOAD/bwf-en/0148.wav
+  CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+  Edited: onset trimmed, resampled, speed/pitch adjusted, gain normalized and short fades.
+  Runtime: hero-browse-glass.wav, hero-confirm-glass.wav.
+- Well Done, qubodup (own applause recording, mixed).
+  https://opengameart.org/content/well-done
+  Recording: https://opengameart.org/sites/default/files/Well%20Done%20CCBY3.ogg
+  CC0 since 2024-10-05 (page explicitly says to ignore the old CCBY3 filename).
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Edited: cropped to 2.2 seconds, resampled, dynamics compressed, normalized and faded.
+  Runtime: hero-crowd-cheer.wav.
+Source recordings and preparation tool retained in development materials.
+Stone UI interactions (2026-10-23)
+bonebrah — Stone Door, CC0 1.0 Universal.
+https://opengameart.org/content/stone-door
+Recording: https://opengameart.org/sites/default/files/stone_door.ogg
+https://creativecommons.org/publicdomain/zero/1.0/
+Adaptations: two short excerpts, mono downmix, speed/pitch variation, DC removal,
+soft dynamic compression, normalized headroom, 1ms attack and 25ms tail fade.
+Runtime files: ui-tap.wav (180ms, replaces the earlier wooden tap), ui-stone-slide.wav (260ms).
+Source and processing map: developer assets/ui-stone/manifest.json.
+The current runtime contains 25 SFX WAV files; the six BGM tracks are credited separately.
